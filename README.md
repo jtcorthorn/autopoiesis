@@ -1,14 +1,22 @@
-# autopoiesis
+# Autopoiesis
 
-A portable method for maintaining and improving useful agent capabilities within human-owned goals.
+Can someone follow your project guide all the way to the data it promises?
 
-Status: initial public package published on 2026-10-14; subsequent local edits are release candidates until independently published and verified. No background service, installer, publisher or self-modification authority is provided. The method can be used with an existing executor.
+Imagine a handbook that links to a catalogue. The catalogue file exists, but the handbook says only “see the catalogue”. An automated reader has no declared path to follow. This small Python check tells you where that route stops.
 
-| Need | Read |
-|---|---|
-| Capability contract and improvement protocol | [METHOD.md](METHOD.md) |
-| Read-only route sensor | [routecheck.py](routecheck.py) |
-| Neutral regression cases | [test_routecheck.py](test_routecheck.py) |
+## Try three outcomes
+
+Download and extract the [repository](https://github.com/jtcorthorn/autopoiesis/archive/refs/heads/main.zip). From its root, run **python demo.py** with Python 3.10 or later. The example writes fictional files in a temporary folder and removes them on exit.
+
+| Result | What happened in this example | Next step |
+| --- | --- | --- |
+| INCOMPLETE | The register is unavailable. | Check the input before drawing a conclusion. |
+| GAP | The register can be read, but the guide omits its path. | Add the missing reference. |
+| PASS | The entry names the guide and the guide names a readable register with the expected collection. | Have the intended user open it and check its contents. |
+
+A route can pass and still point to outdated information. The check cannot verify a person's access or determine which decision is current. It runs on demand and never repairs a live workspace. The [method](METHOD.md) explains how to review a change, test it on a different case and preserve a recovery path.
+
+## Check your own files
 
 Run `python -B routecheck.py --root <instance-root> --manifest <bindings.json>` for a JSON observation. Exit 0 means the declared routes checked successfully, 1 means a broken route, and 2 means an invalid specification or incomplete collection. This proves neither runtime adoption nor business value.
 
